@@ -48,8 +48,11 @@
   nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
   nav a { text-decoration: none; color: var(--texto); font-size: 0.95rem; }
   nav a:hover { color: var(--petroleo); text-decoration: underline; }
+  .barra-acessibilidade { background: var(--salvia); font-size: 0.8rem; }
+  .barra-acessibilidade .dentro { display: flex; justify-content: flex-end; align-items: center; gap: 10px; padding-top: 6px; padding-bottom: 6px; }
+  .barra-acessibilidade span { color: var(--petroleo-escuro); font-weight: 500; }
   .acessibilidade { display: flex; gap: 10px; }
-  .acessibilidade button { font: 500 0.85rem "Lexend", Arial, sans-serif; border: 1.5px solid var(--petroleo); background: transparent; color: var(--petroleo); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+  .acessibilidade button { font: 500 0.75rem "Lexend", Arial, sans-serif; border: 1.5px solid var(--petroleo); background: transparent; color: var(--petroleo); border-radius: 999px; padding: 2px 10px; cursor: pointer; }
   .acessibilidade button[aria-pressed="true"] { background: var(--petroleo); color: #FFFFFF; }
 
   .abertura { padding: 80px 0; background: radial-gradient(circle at 85% 20%, rgba(246, 195, 91, 0.35), transparent 40%), radial-gradient(circle at 10% 90%, rgba(238, 140, 122, 0.22), transparent 45%), var(--fundo); }
@@ -158,6 +161,16 @@
     <strong>Prévia</strong> feita por Filipe Sales para a Danni Vieira Odontologia. Textos e imagens são provisórios.
   </div>
 
+  <div class="barra-acessibilidade">
+    <div class="dentro">
+      <span>Acessibilidade</span>
+      <div class="acessibilidade" role="group" aria-label="Acessibilidade">
+        <button type="button" id="letra" aria-pressed="false">A+ Letra maior</button>
+        <button type="button" id="contraste" aria-pressed="false">Alto contraste</button>
+      </div>
+    </div>
+  </div>
+
   <header>
     <div class="dentro cabecalho">
       <a class="marca" href="#inicio" aria-label="Danni Vieira Odontologia, início">
@@ -173,10 +186,6 @@
         <a href="#tratamentos">Tratamentos</a>
         <a href="#sobre">A dentista</a>
         <a href="#onde">Onde estamos</a>
-        <div class="acessibilidade" role="group" aria-label="Acessibilidade">
-          <button type="button" id="letra" aria-pressed="false">A+ Letra maior</button>
-          <button type="button" id="contraste" aria-pressed="false">Alto contraste</button>
-        </div>
       </nav>
     </div>
   </header>
