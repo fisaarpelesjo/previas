@@ -30,12 +30,12 @@ def _referencia() -> tuple[str, str]:
     return css, script
 
 
-def gerar(ramo: str, nome: str, bairro: str, endereco: str) -> str:
+def gerar(ramo: str, nome: str, bairro: str, endereco: str, cidade: str = "São Paulo") -> str:
     p = PERFIS[ramo]
     e = html.escape
     css, script = _referencia()
     cores = "".join(f"--{k}: {v}; " for k, v in p["cores"].items())
-    mapa = quote_plus(f"{endereco}, São Paulo")
+    mapa = quote_plus(f"{endereco}, {cidade}")
     a, do = p["artigo"], ("do" if p["artigo"] == "o" else "da")
     pilares = "".join(f"<li>{ICONES[i % 4]}<h3>{e(t)}</h3><p>{e(d)}</p></li>" for i, (t, d) in enumerate(p["pilares"]))
     passos = "".join(f"<li><h3>{e(t)}</h3><p>{e(d)}</p></li>" for t, d in p["passos"])
@@ -76,7 +76,7 @@ def gerar(ramo: str, nome: str, bairro: str, endereco: str) -> str:
   </div></header>
   <main id="inicio">
     <section class="abertura"><div class="dentro"><div>
-      <span class="selo">{e(bairro)}, São Paulo</span>
+      <span class="selo">{e(bairro)}, {e(cidade)}</span>
       <h1>{e(p['titulo'])}</h1>
       <p>{e(p['lide'])}</p>
       <div class="botoes"><a class="botao botao-principal" href="#onde">{e(p['cta'])}</a><a class="botao botao-secundario" href="#atendimento">Conheça o atendimento</a></div>
@@ -103,7 +103,7 @@ def gerar(ramo: str, nome: str, bairro: str, endereco: str) -> str:
     </div></section>
     <section class="onde" id="onde"><div class="dentro">
       <div><h2>Onde estamos</h2><dl>
-        <dt>Endereço</dt><dd>{e(endereco)}<br>{e(bairro)}, São Paulo</dd>
+        <dt>Endereço</dt><dd>{e(endereco)}<br>{e(bairro)}, {e(cidade)}</dd>
         <dt>Horários</dt><dd><span class="provisorio">a informar</span></dd>
         <dt>{e(p['cta'])}</dt><dd><a class="telefone" href="tel:+5511000000000">(11) 0000-0000</a> <span class="provisorio">telefone a informar</span></dd>
       </dl>
@@ -112,7 +112,7 @@ def gerar(ramo: str, nome: str, bairro: str, endereco: str) -> str:
     </div></section>
   </main>
   <a class="botao botao-principal agendar-fixo" href="#onde">{e(p['cta'])}</a>
-  <footer><div class="dentro"><p><strong>{e(nome)}</strong></p>{rodape_registro}<p>{e(endereco)}, {e(bairro)}, São Paulo</p></div></footer>
+  <footer><div class="dentro"><p><strong>{e(nome)}</strong></p>{rodape_registro}<p>{e(endereco)}, {e(bairro)}, {e(cidade)}</p></div></footer>
 <script>{script}</script>
 </body>
 </html>
