@@ -19,6 +19,9 @@
     --texto: #1E2B2F;
     --apagado: #52646A;
     --pessego: #F3D9C6;
+    --coral: #EE8C7A;
+    --sol: #F6C35B;
+    --lilas: #B8B1E3;
     --tamanho: 1.0625rem;
   }
   :root[data-contraste="alto"] {
@@ -32,74 +35,116 @@
   body { margin: 0; background: var(--fundo); color: var(--texto); font: 400 var(--tamanho)/1.7 "Lexend", Arial, sans-serif; }
   a { color: var(--petroleo); }
   :focus-visible { outline: 3px solid #E07A3F; outline-offset: 3px; border-radius: 4px; }
-  .faixa-previa { background: var(--petroleo-escuro); color: #FFFFFF; font-size: 0.85rem; text-align: center; padding: 0.5rem 1rem; }
+  .faixa-previa { background: var(--petroleo-escuro); color: #FFFFFF; font-size: 0.85rem; text-align: center; padding: 10px 20px; }
   .faixa-previa strong { font-weight: 600; }
-  .dentro { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+  .dentro { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 
   header { background: var(--superficie); border-bottom: 1px solid var(--salvia); position: sticky; top: 0; z-index: 5; }
-  .cabecalho { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 76px; flex-wrap: wrap; }
-  .marca { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; color: var(--petroleo); }
+  .cabecalho { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-top: 20px; padding-bottom: 20px; flex-wrap: wrap; }
+  .marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--petroleo); }
   .marca svg { flex: none; }
   .marca b { display: block; font-weight: 600; font-size: 1.1rem; line-height: 1.1; }
   .marca small { display: block; color: var(--apagado); font-size: 0.8rem; }
-  nav { display: flex; gap: 1.4rem; flex-wrap: wrap; align-items: center; }
+  nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
   nav a { text-decoration: none; color: var(--texto); font-size: 0.95rem; }
   nav a:hover { color: var(--petroleo); text-decoration: underline; }
-  .acessibilidade { display: flex; gap: 0.4rem; }
-  .acessibilidade button { font: 500 0.85rem "Lexend", Arial, sans-serif; border: 1.5px solid var(--petroleo); background: transparent; color: var(--petroleo); border-radius: 999px; padding: 0.3rem 0.75rem; cursor: pointer; }
+  .acessibilidade { display: flex; gap: 10px; }
+  .acessibilidade button { font: 500 0.85rem "Lexend", Arial, sans-serif; border: 1.5px solid var(--petroleo); background: transparent; color: var(--petroleo); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
   .acessibilidade button[aria-pressed="true"] { background: var(--petroleo); color: #FFFFFF; }
 
-  .abertura { padding: 4.5rem 0 4rem; }
-  .abertura .dentro { display: grid; grid-template-columns: 1.15fr 1fr; gap: 3rem; align-items: center; }
-  .selo { display: inline-block; background: var(--salvia); color: var(--petroleo-escuro); border-radius: 999px; padding: 0.35rem 0.9rem; font-size: 0.9rem; font-weight: 500; }
-  h1 { font-size: clamp(2.1rem, 4.6vw, 3.4rem); line-height: 1.12; font-weight: 600; color: var(--petroleo-escuro); margin: 1rem 0; letter-spacing: -0.02em; }
-  .abertura p { font-size: 1.15em; color: var(--apagado); max-width: 34ch; margin: 0 0 1.75rem; }
-  .botoes { display: flex; gap: 0.75rem; flex-wrap: wrap; }
-  .botao { display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; font-weight: 500; border-radius: 999px; padding: 0.85rem 1.5rem; }
+  .abertura { padding: 80px 0; background: radial-gradient(circle at 85% 20%, rgba(246, 195, 91, 0.35), transparent 40%), radial-gradient(circle at 10% 90%, rgba(238, 140, 122, 0.22), transparent 45%), var(--fundo); }
+  .abertura .dentro { display: grid; grid-template-columns: 1.15fr 1fr; gap: 60px; align-items: center; }
+  .selo { display: inline-block; background: var(--sol); color: var(--petroleo-escuro); border-radius: 999px; padding: 0.35rem 0.9rem; font-size: 0.9rem; font-weight: 500; }
+  h1 { font-size: clamp(2.1rem, 4.6vw, 3.4rem); line-height: 1.12; font-weight: 600; color: var(--petroleo-escuro); margin: 20px 0; letter-spacing: -0.02em; }
+  .abertura p { font-size: 1.15em; color: var(--apagado); max-width: 34ch; margin: 0 0 40px; }
+  .botoes { display: flex; gap: 20px; flex-wrap: wrap; }
+  .botao { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 500; border-radius: 999px; padding: 14px 20px; }
   .botao-principal { background: var(--petroleo); color: #FFFFFF; }
   .botao-principal:hover { background: var(--petroleo-escuro); }
   .botao-secundario { border: 1.5px solid var(--petroleo); color: var(--petroleo); }
   .ilustracao { aspect-ratio: 1 / 1; border-radius: 40% 60% 55% 45% / 50% 45% 55% 50%; background: radial-gradient(circle at 30% 30%, var(--pessego), var(--salvia) 60%, var(--salvia-forte)); display: grid; place-items: center; }
   .ilustracao svg { width: 58%; height: auto; }
 
-  section { padding: 4rem 0; }
-  h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 600; color: var(--petroleo-escuro); margin: 0 0 0.75rem; letter-spacing: -0.01em; }
-  .introducao { color: var(--apagado); max-width: 60ch; margin: 0 0 2rem; }
+  section { padding: 80px 0; }
+  h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 600; color: var(--petroleo-escuro); margin: 0 0 20px; letter-spacing: -0.01em; }
+  .introducao { color: var(--apagado); max-width: 60ch; margin: 0 0 40px; }
 
   .inclusiva { background: var(--petroleo); color: #FFFFFF; }
   .inclusiva h2, .inclusiva .introducao { color: #FFFFFF; }
   .inclusiva .introducao { opacity: 0.9; }
-  .pilares { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.25rem; list-style: none; padding: 0; margin: 0; }
-  .pilares li { background: rgba(255, 255, 255, 0.08); border-radius: 18px; padding: 1.4rem; }
-  .pilares h3 { margin: 0.6rem 0 0.4rem; font-size: 1.1rem; font-weight: 600; }
+  .pilares { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 20px; list-style: none; padding: 0; margin: 0; }
+  .pilares li { background: rgba(255, 255, 255, 0.08); border-radius: 18px; padding: 20px; }
+  .pilares li > svg { background: var(--coral); border-radius: 50%; padding: 8px; width: 48px; height: 48px; }
+  .pilares li:nth-child(2) > svg { background: var(--sol); }
+  .pilares li:nth-child(3) > svg { background: var(--lilas); }
+  .pilares li:nth-child(4) > svg { background: var(--salvia-forte); }
+  .pilares h3 { margin: 10px 0; font-size: 1.1rem; font-weight: 600; }
   .pilares p { margin: 0; opacity: 0.9; font-size: 0.95em; }
 
-  .tratamentos { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; list-style: none; padding: 0; margin: 0; }
-  .tratamentos li { background: var(--superficie); border: 1px solid var(--salvia); border-radius: 18px; padding: 1.4rem; }
-  .tratamentos h3 { margin: 0 0 0.35rem; font-size: 1.05rem; font-weight: 600; color: var(--petroleo-escuro); }
+  .tratamentos { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 20px; list-style: none; padding: 0; margin: 0; }
+  .tratamentos li { background: var(--superficie); border: 1px solid var(--salvia); border-top: 5px solid var(--salvia-forte); border-radius: 18px; padding: 20px; }
+  .tratamentos li:nth-child(3n+2) { border-top-color: var(--coral); }
+  .tratamentos li:nth-child(3n) { border-top-color: var(--sol); }
+  .tratamentos h3 { margin: 0 0 10px; font-size: 1.05rem; font-weight: 600; color: var(--petroleo-escuro); }
   .tratamentos p { margin: 0; color: var(--apagado); font-size: 0.95em; }
 
-  .sobre .dentro { display: grid; grid-template-columns: 1fr 1.3fr; gap: 3rem; align-items: center; }
-  .foto { aspect-ratio: 4 / 5; border-radius: 24px; background: var(--salvia); display: grid; place-items: center; color: var(--apagado); text-align: center; padding: 1rem; font-size: 0.9rem; }
+  .sobre .dentro { display: grid; grid-template-columns: 1fr 1.3fr; gap: 60px; align-items: center; }
+  .foto { aspect-ratio: 4 / 5; border-radius: 24px; background: var(--salvia); display: grid; place-items: center; color: var(--apagado); text-align: center; padding: 20px; font-size: 0.9rem; }
 
-  .onde .dentro { display: grid; grid-template-columns: 1fr 1.4fr; gap: 2.5rem; }
+  .onde .dentro { display: grid; grid-template-columns: 1fr 1.4fr; gap: 60px; }
   .onde dl { margin: 0; }
-  .onde dt { font-weight: 600; color: var(--petroleo-escuro); margin-top: 1rem; }
-  .onde dd { margin: 0.2rem 0 0; color: var(--apagado); }
+  .onde dt { font-weight: 600; color: var(--petroleo-escuro); margin-top: 20px; }
+  .onde dd { margin: 4px 0 0; color: var(--apagado); }
   .mapa { border: 0; width: 100%; min-height: 340px; border-radius: 18px; }
 
 
   .visita { background: var(--superficie); }
-  .passos { list-style: none; counter-reset: passo; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1.25rem; }
-  .passos li { counter-increment: passo; border-left: 3px solid var(--salvia-forte); padding: 0.25rem 0 0.25rem 1.1rem; }
-  .passos li::before { content: counter(passo); display: block; font-size: 2rem; font-weight: 600; color: var(--salvia-forte); line-height: 1; margin-bottom: 0.4rem; }
-  .passos h3 { margin: 0 0 0.3rem; font-size: 1.05rem; font-weight: 600; color: var(--petroleo-escuro); }
+  .passos { list-style: none; counter-reset: passo; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 20px; }
+  .passos li { counter-increment: passo; border-left: 3px solid var(--sol); padding: 0 0 0 20px; }
+  .passos li::before { content: counter(passo); display: block; font-size: 2rem; font-weight: 600; color: var(--coral); line-height: 1; margin-bottom: 10px; }
+  .passos h3 { margin: 0 0 10px; font-size: 1.05rem; font-weight: 600; color: var(--petroleo-escuro); }
   .passos p { margin: 0; color: var(--apagado); font-size: 0.95em; }
-  .agendar-fixo { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 6; box-shadow: 0 8px 24px rgba(22, 58, 67, 0.25); }
-  @media (max-width: 860px) { .agendar-fixo { left: 1rem; right: 1rem; justify-content: center; } footer { padding-bottom: 6rem; } }
-  footer { background: var(--petroleo-escuro); color: #DDE8E3; padding: 2.5rem 0; font-size: 0.9rem; }
-  footer p { margin: 0.25rem 0; }
-  .provisorio { background: #FFF4D6; color: #6B4E00; border-radius: 6px; padding: 0 0.35rem; font-size: 0.85em; }
+  .agendar-fixo { position: fixed; right: 20px; bottom: 20px; z-index: 6; box-shadow: 0 8px 24px rgba(22, 58, 67, 0.25); }
+  @media (max-width: 860px) { .agendar-fixo { left: 20px; right: 20px; justify-content: center; } footer { padding-bottom: 100px; } }
+  .avaliacoes { background: linear-gradient(135deg, #FFF6E8, #FDEDEA); }
+  .nota-google { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 40px; }
+  .nota-google strong { font-size: 3rem; font-weight: 600; color: var(--petroleo-escuro); line-height: 1; }
+  .estrelas { color: #E8A21A; font-size: 1.6rem; letter-spacing: 2px; }
+  .depoimentos { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 20px; list-style: none; padding: 0; margin: 0; }
+  .depoimentos li { background: var(--superficie); border-radius: 18px; padding: 20px; box-shadow: 0 6px 20px rgba(31, 78, 90, 0.08); }
+  .depoimentos p { margin: 0 0 10px; }
+  .depoimentos small { color: var(--apagado); }
+  .telefone { font-weight: 600; text-decoration: none; }
+
+  /* Animações: forma da abertura respirando, dente sorrindo, seções surgindo ao rolar,
+     cartões que sobem no hover e botão de agendar pulsando de leve. Tudo some com
+     "reduzir movimento". */
+  @keyframes respirar { 0%, 100% { border-radius: 40% 60% 55% 45% / 50% 45% 55% 50%; transform: rotate(0deg); }
+    50% { border-radius: 55% 45% 40% 60% / 45% 55% 45% 55%; transform: rotate(6deg); } }
+  @keyframes flutuar { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+  @keyframes pulsar { 0%, 100% { box-shadow: 0 8px 24px rgba(22, 58, 67, 0.25), 0 0 0 0 rgba(238, 140, 122, 0.55); }
+    50% { box-shadow: 0 8px 24px rgba(22, 58, 67, 0.25), 0 0 0 12px rgba(238, 140, 122, 0); } }
+  @keyframes entrar { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+  .ilustracao { animation: respirar 9s ease-in-out infinite; }
+  .ilustracao svg { animation: flutuar 4s ease-in-out infinite; }
+  .abertura .dentro > div:first-child > * { animation: entrar 0.7s ease both; }
+  .abertura .dentro > div:first-child > *:nth-child(2) { animation-delay: 0.1s; }
+  .abertura .dentro > div:first-child > *:nth-child(3) { animation-delay: 0.2s; }
+  .abertura .dentro > div:first-child > *:nth-child(4) { animation-delay: 0.3s; }
+  .revelar { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .revelar.visivel { opacity: 1; transform: none; }
+  .pilares li, .tratamentos li, .depoimentos li { transition: transform 0.25s ease, box-shadow 0.25s ease; }
+  .pilares li:hover, .tratamentos li:hover, .depoimentos li:hover { transform: translateY(-6px); box-shadow: 0 14px 30px rgba(31, 78, 90, 0.16); }
+  .botao { transition: transform 0.2s ease, background 0.2s ease; }
+  .botao:hover { transform: translateY(-2px); }
+  .agendar-fixo { animation: pulsar 2.6s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .revelar { opacity: 1; transform: none; }
+  }
+  footer { background: var(--petroleo-escuro); color: #DDE8E3; padding: 40px 0; font-size: 0.9rem; }
+  footer p { margin: 4px 0; }
+  .provisorio { display: inline-block; white-space: nowrap; background: #FFF4D6; color: #6B4E00; border-radius: 6px; padding: 0 6px; font-size: 0.85em; line-height: 1.6; }
 
   @media (max-width: 860px) {
     .abertura .dentro, .sobre .dentro, .onde .dentro { grid-template-columns: 1fr; }
@@ -214,6 +259,21 @@
       </div>
     </section>
 
+    <section class="avaliacoes" id="avaliacoes">
+      <div class="dentro">
+        <h2>O que os pacientes dizem</h2>
+        <div class="nota-google">
+          <strong>5,0</strong>
+          <div><div class="estrelas" aria-label="5 de 5 estrelas">★★★★★</div><span>no Google <span class="provisorio">nota e número de avaliações reais na versão final</span></span></div>
+        </div>
+        <ul class="depoimentos">
+          <li><p>"Meu filho é autista e foi a primeira vez que ele saiu do dentista tranquilo. A doutora teve toda a paciência do mundo."</p><small>Avaliação no Google <span class="provisorio">exemplo</span></small></li>
+          <li><p>"Sempre tive pavor de dentista. Aqui cada passo foi explicado e eu me senti segura o tempo todo."</p><small>Avaliação no Google <span class="provisorio">exemplo</span></small></li>
+          <li><p>"Atendimento humano de verdade, minha mãe idosa foi tratada com muito carinho."</p><small>Avaliação no Google <span class="provisorio">exemplo</span></small></li>
+        </ul>
+      </div>
+    </section>
+
     <section class="sobre" id="sobre">
       <div class="dentro">
         <div class="foto">Foto da Dra. Danielle<br>(entra na versão final)</div>
@@ -235,9 +295,9 @@
             <dt>Horários</dt>
             <dd><span class="provisorio">a informar</span></dd>
             <dt>Agendamento</dt>
-            <dd>Telefone, WhatsApp ou e-mail da clínica <span class="provisorio">a informar</span></dd>
+            <dd><a class="telefone" href="tel:+5511000000000">(11) 0000-0000</a> <span class="provisorio">telefone a informar</span></dd>
           </dl>
-          <p style="margin-top:1.5rem"><a class="botao botao-principal" href="https://www.google.com/maps/search/?api=1&query=Avenida+Ang%C3%A9lica+2466+S%C3%A3o+Paulo" rel="noopener">Abrir no Google Maps</a></p>
+          <p style="margin-top:40px"><a class="botao botao-principal" href="https://www.google.com/maps/search/?api=1&query=Avenida+Ang%C3%A9lica+2466+S%C3%A3o+Paulo" rel="noopener">Abrir no Google Maps</a></p>
         </div>
         <iframe class="mapa" title="Mapa: Avenida Angélica, 2466, Consolação, São Paulo" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
           src="https://www.google.com/maps?q=Avenida+Ang%C3%A9lica+2466,+S%C3%A3o+Paulo&output=embed"></iframe>
@@ -267,6 +327,17 @@
     }
     alternar(document.getElementById("letra"), "data-letra", "grande");
     alternar(document.getElementById("contraste"), "data-contraste", "alto");
+  })();
+
+  // Seções e cartões surgem ao entrar na tela (sem efeito com "reduzir movimento").
+  (function () {
+    var alvos = document.querySelectorAll("main section:not(.abertura) h2, .pilares li, .passos li, .tratamentos li, .depoimentos li, .nota-google, .foto, .mapa");
+    if (!("IntersectionObserver" in window)) return;
+    alvos.forEach(function (el, i) { el.classList.add("revelar"); el.style.transitionDelay = (i % 4) * 0.08 + "s"; });
+    var obs = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("visivel"); obs.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    alvos.forEach(function (el) { obs.observe(el); });
   })();
 </script>
 </body>
