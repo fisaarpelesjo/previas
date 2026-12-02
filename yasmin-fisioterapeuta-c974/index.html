@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Yasmin Fisioterapeuta (prévia)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --fundo: #F5F8F6;
+    --superficie: #FFFFFF;
+    --petroleo: #1F4E5A;
+    --petroleo-escuro: #163A43;
+    --salvia: #DCE9E2;
+    --salvia-forte: #8DB8A3;
+    --texto: #1E2B2F;
+    --apagado: #52646A;
+    --pessego: #F3D9C6;
+    --coral: #EE8C7A;
+    --sol: #F6C35B;
+    --lilas: #B8B1E3;
+    --tamanho: 1.0625rem;
+  }
+  :root[data-contraste="alto"] {
+    --fundo: #FFFFFF; --superficie: #FFFFFF; --petroleo: #000000; --petroleo-escuro: #000000;
+    --salvia: #FFFFFF; --salvia-forte: #000000; --texto: #000000; --apagado: #000000; --pessego: #FFFFFF;
+  }
+  :root[data-letra="grande"] { --tamanho: 1.25rem; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--fundo); color: var(--texto); font: 400 var(--tamanho)/1.7 "Lexend", Arial, sans-serif; }
+  a { color: var(--petroleo); }
+  :focus-visible { outline: 3px solid #E07A3F; outline-offset: 3px; border-radius: 4px; }
+  .faixa-previa { background: var(--petroleo-escuro); color: #FFFFFF; font-size: 0.85rem; text-align: center; padding: 10px 20px; }
+  .faixa-previa strong { font-weight: 600; }
+  .dentro { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+  header { background: var(--superficie); border-bottom: 1px solid var(--salvia); position: sticky; top: 0; z-index: 5; }
+  .cabecalho { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-top: 20px; padding-bottom: 20px; flex-wrap: wrap; }
+  .marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--petroleo); }
+  .marca svg { flex: none; }
+  .marca b { display: block; font-weight: 600; font-size: 1.1rem; line-height: 1.1; }
+  .marca small { display: block; color: var(--apagado); font-size: 0.8rem; }
+  nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+  nav a { text-decoration: none; color: var(--texto); font-size: 0.95rem; }
+  nav a:hover { color: var(--petroleo); text-decoration: underline; }
+  .barra-acessibilidade { background: var(--salvia); font-size: 0.8rem; }
+  .barra-acessibilidade .dentro { display: flex; justify-content: flex-end; align-items: center; gap: 10px; padding-top: 6px; padding-bottom: 6px; }
+  .barra-acessibilidade span { color: var(--petroleo-escuro); font-weight: 500; }
+  .acessibilidade { display: flex; gap: 10px; }
+  .acessibilidade button { font: 500 0.75rem "Lexend", Arial, sans-serif; border: 1.5px solid var(--petroleo); background: transparent; color: var(--petroleo); border-radius: 999px; padding: 2px 10px; cursor: pointer; }
+  .acessibilidade button[aria-pressed="true"] { background: var(--petroleo); color: #FFFFFF; }
+
+  .abertura { padding: 80px 0; background: radial-gradient(circle at 85% 20%, rgba(246, 195, 91, 0.35), transparent 40%), radial-gradient(circle at 10% 90%, rgba(238, 140, 122, 0.22), transparent 45%), var(--fundo); }
+  .abertura .dentro { display: grid; grid-template-columns: 1.15fr 1fr; gap: 60px; align-items: center; }
+  .selo { display: inline-block; background: var(--sol); color: var(--petroleo-escuro); border-radius: 999px; padding: 0.35rem 0.9rem; font-size: 0.9rem; font-weight: 500; }
+  h1 { font-size: clamp(2.1rem, 4.6vw, 3.4rem); line-height: 1.12; font-weight: 600; color: var(--petroleo-escuro); margin: 20px 0; letter-spacing: -0.02em; }
+  .abertura p { font-size: 1.15em; color: var(--apagado); max-width: 34ch; margin: 0 0 40px; }
+  .botoes { display: flex; gap: 20px; flex-wrap: wrap; }
+  .botao { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 500; border-radius: 999px; padding: 14px 20px; }
+  .botao-principal { background: var(--petroleo); color: #FFFFFF; }
+  .botao-principal:hover { background: var(--petroleo-escuro); }
+  .botao-secundario { border: 1.5px solid var(--petroleo); color: var(--petroleo); }
+  .ilustracao { aspect-ratio: 1 / 1; border-radius: 40% 60% 55% 45% / 50% 45% 55% 50%; background: radial-gradient(circle at 30% 30%, var(--pessego), var(--salvia) 60%, var(--salvia-forte)); display: grid; place-items: center; }
+  .ilustracao svg { width: 58%; height: auto; }
+
+  section { padding: 80px 0; }
+  h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 600; color: var(--petroleo-escuro); margin: 0 0 20px; letter-spacing: -0.01em; }
+  .introducao { color: var(--apagado); max-width: 60ch; margin: 0 0 40px; }
+
+  .inclusiva { background: var(--petroleo); color: #FFFFFF; }
+  .inclusiva h2, .inclusiva .introducao { color: #FFFFFF; }
+  .inclusiva .introducao { opacity: 0.9; }
+  .pilares { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 20px; list-style: none; padding: 0; margin: 0; }
+  .pilares li { background: rgba(255, 255, 255, 0.08); border-radius: 18px; padding: 20px; }
+  .pilares li > svg { background: var(--coral); border-radius: 50%; padding: 8px; width: 48px; height: 48px; }
+  .pilares li:nth-child(2) > svg { background: var(--sol); }
+  .pilares li:nth-child(3) > svg { background: var(--lilas); }
+  .pilares li:nth-child(4) > svg { background: var(--salvia-forte); }
+  .pilares h3 { margin: 10px 0; font-size: 1.1rem; font-weight: 600; }
+  .pilares p { margin: 0; opacity: 0.9; font-size: 0.95em; }
+
+  .tratamentos { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 20px; list-style: none; padding: 0; margin: 0; }
+  .tratamentos li { background: var(--superficie); border: 1px solid var(--salvia); border-top: 5px solid var(--salvia-forte); border-radius: 18px; padding: 20px; }
+  .tratamentos li:nth-child(3n+2) { border-top-color: var(--coral); }
+  .tratamentos li:nth-child(3n) { border-top-color: var(--sol); }
+  .tratamentos h3 { margin: 0 0 10px; font-size: 1.05rem; font-weight: 600; color: var(--petroleo-escuro); }
+  .tratamentos p { margin: 0; color: var(--apagado); font-size: 0.95em; }
+
+  .sobre .dentro { display: grid; grid-template-columns: 1fr 1.3fr; gap: 60px; align-items: center; }
+  .foto { aspect-ratio: 4 / 5; border-radius: 24px; background: var(--salvia); display: grid; place-items: center; color: var(--apagado); text-align: center; padding: 20px; font-size: 0.9rem; }
+
+  .onde .dentro { display: grid; grid-template-columns: 1fr 1.4fr; gap: 60px; }
+  .onde dl { margin: 0; }
+  .onde dt { font-weight: 600; color: var(--petroleo-escuro); margin-top: 20px; }
+  .onde dd { margin: 4px 0 0; color: var(--apagado); }
+  .mapa { border: 0; width: 100%; min-height: 340px; border-radius: 18px; }
+
+
+  .visita { background: var(--superficie); }
+  .passos { list-style: none; counter-reset: passo; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 20px; }
+  .passos li { counter-increment: passo; border-left: 3px solid var(--sol); padding: 0 0 0 20px; }
+  .passos li::before { content: counter(passo); display: block; font-size: 2rem; font-weight: 600; color: var(--coral); line-height: 1; margin-bottom: 10px; }
+  .passos h3 { margin: 0 0 10px; font-size: 1.05rem; font-weight: 600; color: var(--petroleo-escuro); }
+  .passos p { margin: 0; color: var(--apagado); font-size: 0.95em; }
+  .agendar-fixo { position: fixed; right: 20px; bottom: 20px; z-index: 6; box-shadow: 0 8px 24px rgba(22, 58, 67, 0.25); }
+  @media (max-width: 860px) { .agendar-fixo { left: 20px; right: 20px; justify-content: center; } footer { padding-bottom: 100px; } }
+  .avaliacoes { background: linear-gradient(135deg, #FFF6E8, #FDEDEA); }
+  .nota-google { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 40px; }
+  .nota-google strong { font-size: 3rem; font-weight: 600; color: var(--petroleo-escuro); line-height: 1; }
+  .estrelas { color: #E8A21A; font-size: 1.6rem; letter-spacing: 2px; }
+  .depoimentos { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 20px; list-style: none; padding: 0; margin: 0; }
+  .depoimentos li { background: var(--superficie); border-radius: 18px; padding: 20px; box-shadow: 0 6px 20px rgba(31, 78, 90, 0.08); }
+  .depoimentos p { margin: 0 0 10px; }
+  .depoimentos small { color: var(--apagado); }
+  .telefone { font-weight: 600; text-decoration: none; }
+
+  /* Animações: forma da abertura respirando, dente sorrindo, seções surgindo ao rolar,
+     cartões que sobem no hover e botão de agendar pulsando de leve. Tudo some com
+     "reduzir movimento". */
+  @keyframes respirar { 0%, 100% { border-radius: 40% 60% 55% 45% / 50% 45% 55% 50%; transform: rotate(0deg); }
+    50% { border-radius: 55% 45% 40% 60% / 45% 55% 45% 55%; transform: rotate(6deg); } }
+  @keyframes flutuar { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+  @keyframes pulsar { 0%, 100% { box-shadow: 0 8px 24px rgba(22, 58, 67, 0.25), 0 0 0 0 rgba(238, 140, 122, 0.55); }
+    50% { box-shadow: 0 8px 24px rgba(22, 58, 67, 0.25), 0 0 0 12px rgba(238, 140, 122, 0); } }
+  @keyframes entrar { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+  .ilustracao { animation: respirar 9s ease-in-out infinite; }
+  .ilustracao svg { animation: flutuar 4s ease-in-out infinite; }
+  .abertura .dentro > div:first-child > * { animation: entrar 0.7s ease both; }
+  .abertura .dentro > div:first-child > *:nth-child(2) { animation-delay: 0.1s; }
+  .abertura .dentro > div:first-child > *:nth-child(3) { animation-delay: 0.2s; }
+  .abertura .dentro > div:first-child > *:nth-child(4) { animation-delay: 0.3s; }
+  .revelar { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .revelar.visivel { opacity: 1; transform: none; }
+  .pilares li, .tratamentos li, .depoimentos li { transition: transform 0.25s ease, box-shadow 0.25s ease; }
+  .pilares li:hover, .tratamentos li:hover, .depoimentos li:hover { transform: translateY(-6px); box-shadow: 0 14px 30px rgba(31, 78, 90, 0.16); }
+  .botao { transition: transform 0.2s ease, background 0.2s ease; }
+  .botao:hover { transform: translateY(-2px); }
+  .agendar-fixo { animation: pulsar 2.6s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .revelar { opacity: 1; transform: none; }
+  }
+  footer { background: var(--petroleo-escuro); color: #DDE8E3; padding: 40px 0; font-size: 0.9rem; }
+  footer p { margin: 4px 0; }
+  .provisorio { display: inline-block; white-space: nowrap; background: #FFF4D6; color: #6B4E00; border-radius: 6px; padding: 0 6px; font-size: 0.85em; line-height: 1.6; }
+
+  @media (max-width: 860px) {
+    .abertura .dentro, .sobre .dentro, .onde .dentro { grid-template-columns: 1fr; }
+    .ilustracao { max-width: 320px; }
+    nav a { display: none; }
+  }
+
+  :root:not([data-contraste="alto"]) { --petroleo: #0F5C4D; --petroleo-escuro: #0B4439; --salvia: #DDF0EA; --salvia-forte: #5FB8A2; --pessego: #F6DEC8; --coral: #EF8F6E; --sol: #F6C35B; --lilas: #9FD3E6; --fundo: #F4F8F6;  }
+</style>
+</head>
+<body>
+  <div class="faixa-previa" role="note"><strong>Prévia</strong> feita por Filipe Sales para a Yasmin Fisioterapeuta. Textos e imagens são provisórios.</div>
+  <div class="barra-acessibilidade"><div class="dentro"><span>Acessibilidade</span>
+    <div class="acessibilidade" role="group" aria-label="Acessibilidade">
+      <button type="button" id="letra" aria-pressed="false">A+ Letra maior</button>
+      <button type="button" id="contraste" aria-pressed="false">Alto contraste</button>
+    </div></div></div>
+  <header><div class="dentro cabecalho">
+    <a class="marca" href="#inicio" aria-label="Yasmin Fisioterapeuta, início">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#0F5C4D"/><circle cx="20" cy="11" r="3" fill="#FFFFFF"/><path d="M20 15v9M12 18l8 3 8-3M15 31l5-7 5 7" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><b>Yasmin Fisioterapeuta</b><small>Fisioterapia</small></span>
+    </a>
+    <nav aria-label="Seções"><a href="#atendimento">Atendimento</a><a href="#primeira-visita">Primeira visita</a><a href="#servicos">Especialidades</a><a href="#onde">Onde estamos</a></nav>
+  </div></header>
+  <main id="inicio">
+    <section class="abertura"><div class="dentro"><div>
+      <span class="selo">Parque das Américas, Mauá</span>
+      <h1>Movimento sem dor, de volta à sua rotina</h1>
+      <p>Fisioterapia com avaliação individual e acompanhamento de perto.</p>
+      <div class="botoes"><a class="botao botao-principal" href="#onde">Agendar avaliação</a><a class="botao botao-secundario" href="#atendimento">Conheça o atendimento</a></div>
+    </div>
+    <div class="ilustracao" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="26" r="10" fill="#FFFFFF" stroke="#0F5C4D" stroke-width="3"/><path d="M60 38v32M34 48l26 10 26-10M42 96l18-26 18 26" fill="none" stroke="#0F5C4D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></section>
+    <section class="inclusiva" id="atendimento"><div class="dentro">
+      <h2>Como trabalhamos</h2><p class="introducao">Cada corpo tem a sua história. O tratamento parte dela.</p><ul class="pilares"><li><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 9v7l5 3" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg><h3>Avaliação completa</h3><p>Entendemos a origem da dor antes de tratar.</p></li><li><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="9" r="4" fill="none" stroke="#fff" stroke-width="2"/><path d="M8 28c0-5 3.5-9 8-9s8 4 8 9" fill="none" stroke="#fff" stroke-width="2"/></svg><h3>Atendimento individual</h3><p>Sessões com atenção só para você.</p></li><li><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27s-10-6-10-13a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 7-10 13-10 13z" fill="none" stroke="#fff" stroke-width="2"/></svg><h3>Exercícios para casa</h3><p>Orientações para continuar o cuidado no dia a dia.</p></li><li><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="7" width="22" height="20" rx="3" fill="none" stroke="#fff" stroke-width="2"/><path d="M5 13h22M11 4v6M21 4v6" stroke="#fff" stroke-width="2"/></svg><h3>Acompanhamento</h3><p>Evolução registrada e revisada a cada etapa.</p></li></ul>
+    </div></section>
+    <section class="visita" id="primeira-visita"><div class="dentro">
+      <h2>Como começa o tratamento</h2><p class="introducao">Do primeiro contato à alta, você sabe sempre o próximo passo.</p><ol class="passos"><li><h3>Avaliação</h3><p>Conversa, testes de movimento e exame físico.</p></li><li><h3>Plano de tratamento</h3><p>Objetivos e número de sessões combinados com você.</p></li><li><h3>Sessões</h3><p>Técnicas e exercícios adaptados à sua evolução.</p></li><li><h3>Alta e prevenção</h3><p>Orientações para manter os resultados no dia a dia.</p></li></ol>
+    </div></section>
+    <section id="servicos"><div class="dentro">
+      <h2>Especialidades</h2><p class="introducao">Lista provisória: na versão final entram os serviços que vocês oferecem. <span class="provisorio">a confirmar</span></p>
+      <ul class="tratamentos"><li><h3>Ortopedia e coluna</h3><p>Dores nas costas, pescoço e articulações.</p></li><li><h3>Pós-operatório</h3><p>Recuperação depois de cirurgias.</p></li><li><h3>Esportiva</h3><p>Tratamento e prevenção de lesões no esporte.</p></li><li><h3>Pilates</h3><p>Fortalecimento e postura com acompanhamento.</p></li><li><h3>Idosos</h3><p>Equilíbrio, força e autonomia.</p></li><li><h3>RPG e postura</h3><p>Correção postural com avaliação individual.</p></li></ul>
+    </div></section>
+    <section class="avaliacoes" id="avaliacoes"><div class="dentro">
+      <h2>O que os pacientes dizem</h2>
+      <div class="nota-google"><strong>5,0</strong><div><div class="estrelas" aria-label="5 de 5 estrelas">★★★★★</div><span>no Google <span class="provisorio">nota e número de avaliações reais na versão final</span></span></div></div>
+      <ul class="depoimentos"><li><p>"Atendimento muito atencioso, me explicaram cada exercício."</p><small>Avaliação no Google <span class="provisorio">exemplo</span></small></li><li><p>"Ambiente agradável e horários que cabem na minha rotina."</p><small>Avaliação no Google <span class="provisorio">exemplo</span></small></li><li><p>"Profissionais dedicados, recomendo de olhos fechados."</p><small>Avaliação no Google <span class="provisorio">exemplo</span></small></li></ul>
+    </div></section>
+    <section class="sobre" id="sobre"><div class="dentro">
+      <div class="foto">Foto do(a) fisioterapeuta<br>(entra na versão final)</div>
+      <div><h2>Quem cuida de você</h2><p>Aqui entra a apresentação do(a) fisioterapeuta: formação, especializações e experiência. <span class="provisorio">texto provisório</span></p><p><strong>CREFITO-3:</strong> <span class="provisorio">número a informar</span></p></div>
+    </div></section>
+    <section class="onde" id="onde"><div class="dentro">
+      <div><h2>Onde estamos</h2><dl>
+        <dt>Endereço</dt><dd>RUA CALIFORNIA 573 PARQUE DAS AMERICAS<br>Parque das Américas, Mauá</dd>
+        <dt>Horários</dt><dd><span class="provisorio">a informar</span></dd>
+        <dt>Agendar avaliação</dt><dd><a class="telefone" href="tel:+5511000000000">(11) 0000-0000</a> <span class="provisorio">telefone a informar</span></dd>
+      </dl>
+      <p style="margin-top:40px"><a class="botao botao-principal" href="https://www.google.com/maps/search/?api=1&query=RUA+CALIFORNIA+573+PARQUE+DAS+AMERICAS%2C+Mau%C3%A1" rel="noopener">Abrir no Google Maps</a></p></div>
+      <iframe class="mapa" title="Mapa: RUA CALIFORNIA 573 PARQUE DAS AMERICAS" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=RUA+CALIFORNIA+573+PARQUE+DAS+AMERICAS%2C+Mau%C3%A1&output=embed"></iframe>
+    </div></section>
+  </main>
+  <a class="botao botao-principal agendar-fixo" href="#onde">Agendar avaliação</a>
+  <footer><div class="dentro"><p><strong>Yasmin Fisioterapeuta</strong></p><p>Responsável técnico: fisioterapeuta responsável, CREFITO-3 <span class="provisorio">número</span></p><p>RUA CALIFORNIA 573 PARQUE DAS AMERICAS, Parque das Américas, Mauá</p></div></footer>
+<script>
+  (function () {
+    var raiz = document.documentElement;
+    function alternar(botao, atributo, valor) {
+      botao.addEventListener("click", function () {
+        var ligado = raiz.getAttribute(atributo) === valor;
+        if (ligado) { raiz.removeAttribute(atributo); } else { raiz.setAttribute(atributo, valor); }
+        botao.setAttribute("aria-pressed", String(!ligado));
+      });
+    }
+    alternar(document.getElementById("letra"), "data-letra", "grande");
+    alternar(document.getElementById("contraste"), "data-contraste", "alto");
+  })();
+
+  // Seções e cartões surgem ao entrar na tela (sem efeito com "reduzir movimento").
+  (function () {
+    var alvos = document.querySelectorAll("main section:not(.abertura) h2, .pilares li, .passos li, .tratamentos li, .depoimentos li, .nota-google, .foto, .mapa");
+    if (!("IntersectionObserver" in window)) return;
+    alvos.forEach(function (el, i) { el.classList.add("revelar"); el.style.transitionDelay = (i % 4) * 0.08 + "s"; });
+    var obs = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("visivel"); obs.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    alvos.forEach(function (el) { obs.observe(el); });
+  })();
+</script>
+</body>
+</html>
